@@ -45,7 +45,7 @@ echo "size=$SIZE sha256=$SHA tag=$TAG"
 # 1. Upload the asset first so the feed never points at a missing file.
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 cp "$APK" "$TMP/$ASSET"
-gh release create "$TAG" "$TMP/$ASSET" --repo "$REPO" --target main --title "Poco Android $VNAME" --notes "$NOTES"
+gh release create "$TAG" "$TMP/$ASSET" --repo "$REPO" --target main --title "Poco Android $VNAME" --notes "$NOTES" --latest=false
 echo "release $TAG created"
 
 # 2. Write manifest (keeps any existing ios block).

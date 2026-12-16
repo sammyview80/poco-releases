@@ -49,7 +49,7 @@ if [ "$DRY" -eq 1 ]; then gen; exit 0; fi
 T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
 git pull --ff-only origin main 2>/dev/null || true
 cp "$IPA" "$T/$ASSET"
-gh release create "$TAG" "$T/$ASSET" --repo "$REPO" --target main --title "Poco iOS $VER" --notes "$NOTES"
+gh release create "$TAG" "$T/$ASSET" --repo "$REPO" --target main --title "Poco iOS $VER" --notes "$NOTES" --latest=false
 gen > "$T/altstore.json"
 cp "$T/altstore.json" altstore.json
 git add altstore.json
