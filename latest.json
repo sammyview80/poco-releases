@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "android": {
-    "versionCode": 1000,
-    "versionName": "0.1.0",
+    "versionCode": 1001,
+    "versionName": "0.1.1",
     "minSdk": 24,
-    "url": "https://github.com/sammyview80/poco-releases/releases/download/android-v0.1.0/poco-0.1.0.apk",
-    "sha256": "8320f708e611ee85d4cbcd09fb5e0aca4a74fdb8e10669f05cb1a397b75d3267",
-    "size": 23685141,
-    "notes": "First release.",
-    "published": "2026-12-16T12:08:45Z"
+    "url": "https://github.com/sammyview80/poco-releases/releases/download/android-v0.1.1/poco-0.1.1.apk",
+    "sha256": "a4f58bb207074d059c17fc154bdf98cfebe14e3e2443f612c1b1f696a05818fb",
+    "size": 24004853,
+    "notes": "In-app updates, home-screen widget and shortcuts, subagent detail page, path links, notification diagnostics, and parity with the iOS app.",
+    "published": "2026-12-16T12:32:18Z"
   }
 }
