@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "android": {
+    "versionCode": 1000,
+    "versionName": "0.1.0",
+    "minSdk": 24,
+    "url": "https://github.com/sammyview80/poco-releases/releases/download/android-v0.1.0/poco-0.1.0.apk",
+    "sha256": "8320f708e611ee85d4cbcd09fb5e0aca4a74fdb8e10669f05cb1a397b75d3267",
+    "size": 23685141,
+    "notes": "First release.",
+    "published": "2026-12-16T12:08:45Z"
+  }
+}
