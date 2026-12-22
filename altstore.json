@@ -1,0 +1,22 @@
+{
+  "name": "Poco",
+  "identifier": "com.sumx.poco.source",
+  "apps": [
+    {
+      "name": "Poco",
+      "bundleIdentifier": "com.sumx.poco",
+      "developerName": "SumX",
+      "localizedDescription": "Poco by SumX.",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-22T20:24:12Z",
+          "size": 17582883,
+          "downloadURL": "https://github.com/sammyview80/poco-releases/releases/download/ios-v1.0.1/Poco-1.0.1.ipa",
+          "minOSVersion": "18.0",
+          "localizedDescription": "Read Claude Code and Codex subagent chats, update Claude Code, Codex and other tools from your phone, follow workspace updates on Home, a better model picker and chat search, and many fixes for sending and syncing."
+        }
+      ]
+    }
+  ]
+}
